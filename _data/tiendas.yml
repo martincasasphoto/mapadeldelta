@@ -1,0 +1,4 @@
+# Links a las tiendas de la app. Con el link vacío, el botón de la página dice "Próximamente".
+# Cuando la app esté publicada, completar acá (y nada más): el QR del póster ya lleva a esta página.
+ios: ""
+android: ""

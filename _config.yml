@@ -1,0 +1,5 @@
+# Configuración de la página (GitHub Pages / Jekyll). El tema da el diseño y hace que se vea bien en el celular.
+title: Mapa del Delta
+description: Cómo llegar por agua en el Delta del Tigre
+lang: es
+theme: jekyll-theme-minimal
